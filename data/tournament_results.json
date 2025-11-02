@@ -1,0 +1,102 @@
+[
+  {
+    "Player":"Max Homa",
+    "Round":1,
+    "Avg Putts\/Hole":1.8888888889
+  },
+  {
+    "Player":"Max Homa",
+    "Round":2,
+    "Avg Putts\/Hole":1.6111111111
+  },
+  {
+    "Player":"Max Homa",
+    "Round":3,
+    "Avg Putts\/Hole":1.9444444444
+  },
+  {
+    "Player":"Max Homa",
+    "Round":4,
+    "Avg Putts\/Hole":1.8333333333
+  },
+  {
+    "Player":"Rory McIlroy",
+    "Round":1,
+    "Avg Putts\/Hole":1.7222222222
+  },
+  {
+    "Player":"Rory McIlroy",
+    "Round":2,
+    "Avg Putts\/Hole":1.6111111111
+  },
+  {
+    "Player":"Rory McIlroy",
+    "Round":3,
+    "Avg Putts\/Hole":2.0
+  },
+  {
+    "Player":"Rory McIlroy",
+    "Round":4,
+    "Avg Putts\/Hole":1.8333333333
+  },
+  {
+    "Player":"Tiger Woods",
+    "Round":1,
+    "Avg Putts\/Hole":1.8333333333
+  },
+  {
+    "Player":"Tiger Woods",
+    "Round":2,
+    "Avg Putts\/Hole":1.6666666667
+  },
+  {
+    "Player":"Tiger Woods",
+    "Round":3,
+    "Avg Putts\/Hole":1.8333333333
+  },
+  {
+    "Player":"Tiger Woods",
+    "Round":4,
+    "Avg Putts\/Hole":1.9444444444
+  },
+  {
+    "Player":"Random AI Golfer",
+    "Round":1,
+    "Avg Putts\/Hole":1.7777777778
+  },
+  {
+    "Player":"Random AI Golfer",
+    "Round":2,
+    "Avg Putts\/Hole":1.6111111111
+  },
+  {
+    "Player":"Random AI Golfer",
+    "Round":3,
+    "Avg Putts\/Hole":1.8888888889
+  },
+  {
+    "Player":"Random AI Golfer",
+    "Round":4,
+    "Avg Putts\/Hole":2.0
+  },
+  {
+    "Player":"Amateur",
+    "Round":1,
+    "Avg Putts\/Hole":1.7777777778
+  },
+  {
+    "Player":"Amateur",
+    "Round":2,
+    "Avg Putts\/Hole":1.8333333333
+  },
+  {
+    "Player":"Amateur",
+    "Round":3,
+    "Avg Putts\/Hole":1.8888888889
+  },
+  {
+    "Player":"Amateur",
+    "Round":4,
+    "Avg Putts\/Hole":1.8333333333
+  }
+]

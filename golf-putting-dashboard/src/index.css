@@ -1,0 +1,107 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Slow pulse animation for header glow */
+@keyframes pulse-slow {
+	0% { opacity: 1; transform: translateZ(0); }
+	50% { opacity: 0.7; }
+	100% { opacity: 1; transform: translateZ(0); }
+}
+
+.animate-pulse-slow {
+	animation: pulse-slow 4s ease-in-out infinite;
+}
+
+/* Red glow animation for LIVE indicator */
+.glow-red {
+	animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+	from { text-shadow: 0 0 4px red; }
+	to { text-shadow: 0 0 10px orange; }
+}
+
+/* Gold pulsing glow for leaderboard leader */
+.leader-glow {
+	animation: goldPulse 2s infinite alternate;
+	text-shadow: 0 0 5px rgba(255, 215, 0, 0.6), 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
+@keyframes goldPulse {
+	from { text-shadow: 0 0 4px rgba(255,215,0,0.4), 0 0 8px rgba(255,215,0,0.2); }
+	to   { text-shadow: 0 0 8px rgba(255,215,0,0.8), 0 0 20px rgba(255,215,0,0.5); }
+}
+
+/* Fade-in (simple opacity) used by overlays and intro */
+.fade-in { animation: fadeIn 1s ease-in forwards; }
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+/* Rank change flashes */
+.rank-up {
+	animation: flashUp 1.2s ease-out;
+}
+
+@keyframes flashUp {
+	0% { background-color: rgba(16, 185, 129, 0.28); }
+	100% { background-color: transparent; }
+}
+
+.rank-down {
+	animation: flashDown 1.2s ease-out;
+}
+
+@keyframes flashDown {
+	0% { background-color: rgba(239, 68, 68, 0.28); }
+	100% { background-color: transparent; }
+}
+
+/* Live header shimmer */
+.live-banner {
+	position: relative;
+}
+.live-banner::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: -150%;
+	width: 150%;
+	height: 100%;
+	background: linear-gradient(120deg, rgba(255,255,255,0.14) 0%, rgba(255,255,255,0.05) 60%, rgba(255,255,255,0) 100%);
+	transform: skewX(-15deg);
+	animation: shimmer 5s ease-in-out infinite;
+	pointer-events: none;
+}
+
+@keyframes shimmer {
+	0% { left: -150%; }
+	50% { left: 150%; }
+	100% { left: 150%; }
+}
+
+/* Small responsive tweaks */
+@media (max-width: 640px) {
+	.text-sm-mobile { font-size: 0.85rem; }
+}
+
+/* Intro and fadeDown animation for banners */
+.animate-fadeDown { animation: fadeDown 1.2s ease-out forwards; }
+
+@keyframes fadeDown {
+	from { transform: translateY(-20px); opacity: 0; }
+	to { transform: translateY(0); opacity: 1; }
+}
+
+/* Weather transition helper for smooth background + opacity changes */
+.weather-transition {
+	transition: background-color 0.8s ease, opacity 0.8s ease;
+}
+
+/* small highlight for leaderboard changes (for extra polish) */
+.highlight {
+	background-color: #d1fae5;
+	transition: background-color 1s ease;
+}
